@@ -18,7 +18,7 @@ A Terraform module for managing the account level [Amazon S3 Block Public Access
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -26,7 +26,7 @@ A Terraform module for managing the account level [Amazon S3 Block Public Access
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -42,7 +42,7 @@ provider "aws" {
 }
 
 module "s3_global" {
-  source = "git::https://github.com/virsas/terraform-aws-s3-global.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-s3-global.git?ref=v3.0"
 }
 ```
 
@@ -56,7 +56,7 @@ provider "aws" {
 }
 
 module "s3_global" {
-  source = "git::https://github.com/virsas/terraform-aws-s3-global.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-s3-global.git?ref=v3.0"
 
   block_public_acls       = true
   ignore_public_acls      = true
